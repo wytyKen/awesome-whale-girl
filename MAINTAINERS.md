@@ -34,15 +34,22 @@ GitHub 搜索关键词库（每轮按需组合，`sort=stars` 与 `sort=updated`
 
 ## 5. 观察名单（养一养再收）
 
-- 网易云听歌小簇（ncm-player、dsh-MusicPlayer 等，2–5 星）：涨起来后归入「语音与歌声」邻近分类。
+- 网易云听歌小簇（ncm-player、dsh-MusicPlayer 等，2–5 星）：涨起来后归入「语音与歌声」邻近分类（2026-12-02 复核无明显增长）。
 - 微博方向小件（weibo-wallpaper-dsh-plugin 等，1–2 星）。
-- dsh-plugin-moments：代码完整但 2026-08 后无维护；长期无更新则考虑移除。
-- Dsh_douyin、ai-biaoqingbao：实现通过审查但无正式 LICENSE，关注授权补充情况。
-- wytyKen/dsh-whale-life：维护者本人规划中的项目，待其示意、基本成熟后再收录。
-- Work-Fisher/ai-girlfriend-v2：87★ 但源码仓库不自含运行链（整合包在 Git 外）、无许可证且一次性发布；若补充依赖声明与许可再评估（2026-11-15 审查结论）。
-- Jack-Cherish/DSQQ：Windows 大肥鱼 QQ 一键安装包（AstrBot + NapCat），Python 安装器与测试代码完整，但仓库无 LICENSE 且分发依赖外部 790 MB SFX 包；待补充许可声明后再评估（2026-11-25 审查结论）。
-- XCool-603/dafeiyu-live：大肥鱼 3D 骨骼跳舞与抖音弹幕直播系统，服务端与前端代码完整，但无 LICENSE 且仓内直接提交疑似第三方版权音乐与未标明出处的模型/立绘；待清理授权后再评估（2026-11-25 审查结论）。
-- kinganyi/fish：大肥鱼生命系统（长期记忆与多会话协作层），实现体量完整，但根 LICENSE（Apache-2.0）与 README 徽章（proprietary）冲突且偏通用编码协作；待授权与定位明确后再评估（2026-11-25 审查结论）。
+- dsh-plugin-moments：代码完整但 2026-08 后无维护（2026-12-02 复核仍停留在 2026-08-21）；长期无更新则考虑移除。
+- Dsh_douyin、ai-biaoqingbao：实现通过审查但无正式 LICENSE，关注授权补充情况（2026-12-02 复核均仍无 LICENSE）。
+- wytyKen/dsh-whale-life：维护者本人规划中的项目，待其示意、基本成熟后再收录（2026-12-02 复核暂无新推送）。
+- Work-Fisher/ai-girlfriend-v2：87★ 但源码仓库不自含运行链（整合包在 Git 外）、无许可证且一次性发布；若补充依赖声明与许可再评估（2026-11-15 审查结论；2026-12-02 复核仍无 LICENSE）。
+- Jack-Cherish/DSQQ：Windows 大肥鱼 QQ 一键安装包（AstrBot + NapCat），Python 安装器与测试代码完整，但仓库无 LICENSE 且分发依赖外部 790 MB SFX 包；待补充许可声明后再评估（2026-11-25 审查结论；2026-12-02 复核仍无 LICENSE）。
+- XCool-603/dafeiyu-live：大肥鱼 3D 骨骼跳舞与抖音弹幕直播系统，服务端与前端代码完整，但无 LICENSE 且仓内直接提交疑似第三方版权音乐与未标明出处的模型/立绘；待清理授权后再评估（2026-11-25 审查结论；2026-12-02 复核仍无 LICENSE）。
+- kinganyi/fish：大肥鱼生命系统（长期记忆与多会话协作层），实现体量完整，但根 LICENSE（Apache-2.0）与 README 徽章（proprietary）冲突且偏通用编码协作；待授权与定位明确后再评估（2026-11-25 审查结论；2026-12-02 复核见 2026-11-26 新推送与 229 项测试，但许可徽章冲突未消除，维持观察）。
+- gmskywalker/deepseek-fat-fish-codex-pet：Codex V2 蓝色大肥鱼动画图集包，纯素材无代码且仓库缺少正式 `LICENSE` 文件，待补充正式许可后再评估（2026-12-02 审查结论）。
+- xituisuany-max/dsh-client-ui-pet：DSH Web 序列帧大肥鱼桌宠，README 与 `package.json` 标为 MIT，但缺少根 `LICENSE` 与序列帧素材授权说明且依赖外置 `proxy-bridge` 服务，待补齐许可与素材边界后再评估（2026-12-02 审查结论）。
+- Eynnzerr/blue-fish-studio：大肥鱼表情工坊网页制图器，素材来源声明完整（引用 `blue-fish-archive`），但文档自述源码许可证尚未指定且缺根 `LICENSE` 文件，待补充源码 `LICENSE` 后完成树审查再评估（2026-12-02 审查结论）。
+- azwosile/DeepSeek-whale-girl-3D：Blender 鲸鱼娘 3D 装配与物理绑定归档（代码 MIT，自有工程 CC BY-NC-SA 4.0），但仓内直接包含未确认公开分发权限的外部 `OC5` 参考工程及未附原始授权文件的案例音频，且依赖 6 GB+ Git LFS，待理清外部素材与音频授权后再评估（2026-12-02 审查结论）。
+- sh2234113/feiyu-room-template：Three.js 3D 房间模板与 QQ 桥接工程（代码 MIT，2D 立绘 CC BY-NC-SA 4.0），但仓库直接提交 113 MB 第三方闭源软件安装包（`AI-Manager-*.msi/.dmg`）并禁止非权利人再分发，待移除闭源安装包后再评估（2026-12-02 审查结论）。
+- roseion/dsh-dayu-fish-skin：DSH Web 大肥鱼皮肤与注入脚本，代码 MIT，但仓内混收无原作者署名的本地下载梗图与无正式许可上游素材且直接修改前端 dist，待理清逐图授权后再评估（2026-12-02 审查结论）。
+- YJackie-Li/DeepSeek-chan：神宫凉子 / 霓虹猫免费 VTube Studio 大肥鱼 Live2D 模型仓库，无正式 `LICENSE` 文件且《使用须知》明确禁止二次配布与再分发，暂仅作渠道观察（2026-12-02 审查结论）。
 
 ## 6. 既有约定
 
