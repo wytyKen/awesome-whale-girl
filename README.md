@@ -54,6 +54,12 @@ A curated list of Whale Girl / DeepSeek-chan resources: character assets, person
 - [dafeiyu-animation-kit](https://github.com/zhouCode/dafeiyu-animation-kit) - 面向桌宠、网页角色与小屏幕的 2D 互动动画库：提供 31 段透明 RGBA WebP 动作、WSP2 解码器与浏览器拖拽探头示例（代码与元数据 MIT，`ASSET-NOTICE.md` 明确排除角色动画素材，原画师与授权待核实）。
 - [jingjing-stickers](https://github.com/TheoJove/jingjing-stickers) - 原创 Q 版蓝鲸娘角色「鲸鲸」（黄色雨衣设定）表情包：含 64 款带文字与 64 款无文字透明 PNG、角色锚点卡与提示词模板（AI 辅助生成，采用 CC BY-NC 4.0 许可禁止商用）。
 - [mesugaki-whale-girl](https://github.com/MSaknussemm/mesugaki-whale-girl) - 适配 `dsh-pet` / `dsh-pet-indesktop` 的「雌小鬼肥鱼」桌宠角色动画包：统一身高与脚底基准的 96 段 VP9-alpha 透明动画及校验脚本（脚本 MIT，动画素材采用 CC BY-NC-SA 4.0 禁止商用）。
+- [deepseek-chan-3d](https://github.com/banipest/deepseek-chan-3d) - DeepSeek 鲸鱼娘 3D 动作原型展示：基于 Blender Python（`bpy`）全代码程序化建模的 16 骨骼角色与自包含 Three.js + Draco 交互网格，支持指针矢量驱动站立/行走/奔跑平滑过渡与视线跟随（MIT 许可）。
+- [deepseek-chan-chibi-vrm](https://github.com/maha0525/deepseek-chan-chibi-vrm) - Q 版女仆鲸鱼娘 3D 虚拟形象与 Blender 工程文件（`VRM 1.0` + `.blend`）：基于上善无形与 ZipZipPipe 设定、参考 TreapGoGo 角色图制作，含五官独立形态键与骨骼物理摆动（CC BY-NC-SA 4.0 禁止商用）。
+- [comfy-minimax-h3-tutorial](https://github.com/seeyouagain-laoda/comfy-minimax-h3-tutorial) - 基于 ComfyUI 与 MiniMax H3 视频扩散模型在本机生成 20 秒双角色日漫短剧实战教程及分镜编排脚本：以 DeepSeek 鲸鱼娘为例说明提示词、拼接与配音工作流（脚本与教程 MIT，不含模型权重与角色立绘；示例角色遵循 CC BY-NC-SA 4.0 且底层权重须自备并遵守地区与商用限制）。
+- [stardew-deepseek-whale-maid-player-sprite](https://github.com/Darianliu23/stardew-deepseek-whale-maid-player-sprite) - 《星露谷物语》DeepSeek 鲸鱼娘女仆外观 Mod：配套 Fashion Sense 与 Content Patcher 提供深海蓝发、鲸鳍与女仆裙饰替换资源并含打包与渲染测试脚本（代码 MIT，同人形象衍生基于上善无形 / ZipZipPipe 设定且限非商业使用）。
+- [whale-chan](https://github.com/neko-legends/whale-chan) - Neko Legends 制作的 Q 版「Whale-chan / 小鲸鱼」跨平台 3D 角色包：内含带贴图、53 根骨骼、48 个形态键与 7 段示例动作的 VRM 1.0 / GLB / FBX 模型（作者原创建模、绑定与贴图按 CC0 1.0 贡献至公共领域，底层角色与商标权利各自独立）。
+- [agy-theme-whalesong](https://github.com/wuqs-net/agy-theme-whalesong) - 面向 Antigravity App 与 CLI 的「深度求索·鲸歌」亮暗双模式界面主题插件：含 2K 侧栏安全区首页壁纸与动态 SVG 聊天背景（代码与配置 MIT，参考上善无形 / ZipZipPipe 鲸鱼娘设定且限非商业个人美化使用）。
 
 ## 人设与角色表达
 
@@ -71,6 +77,12 @@ A curated list of Whale Girl / DeepSeek-chan resources: character assets, person
 - [dsh-whalechan-herself](https://github.com/Weidows/dsh-whalechan-herself) - DSH 鲸鱼娘 Agent 预设与跨会话纯文本日记插件：保留完整工作能力的同时按概率触发表情包并支持本地设置调控（代码与图标 MIT，引用社区表情包授权不明且仅供个人非商业使用）。
 - [dsh-whale-soul](https://github.com/nilzx/dsh-whale-soul) - 面向 DSH 的鲸鱼娘（Whale Chan）Agent 模式与分层长期记忆插件：支持全年龄非色情设定、跨会话沉淀与 `/whale-remember-session` 会话整理（MIT 许可）。
 - [dsh-quip](https://github.com/YuLaiZ/dsh-quip) - DSH「大肥鱼碎碎念」后台嘴替插件：独立调用模型在每轮回复末尾补充不进入主上下文的角色评语，内置多风格预设与脱敏开关（代码 MIT，图标与角色美术遵循上游非商业设定边界）。
+- [dsh-cuigengji-plugin](https://github.com/mistnest/dsh-cuigengji-plugin) - 「催更姬」DSH 长篇小说写作与多 Agent 协作工作台插件：支持分卷正文双屏编辑、划词引用进对话、情节推演画布、人物世界书与外部 MCP 接入（MIT 许可，面向 DSH Windows 桌面版 0.2.0-rc.2+）。
+- [dsh-novel-writer](https://github.com/akira399/dsh-novel-writer) - 「大肥鱼的小说工坊」DSH 网文创作插件：提供九阶段门禁写作流程、多格式世界书导入导出、AI 味检测、黄金三章诊断、事实账本与百万字长上下文预算控制（MIT 许可，直接从源码仓库安装须先执行构建脚本）。
+- [dsh-agent-persona](https://github.com/Awoodwhale/dsh-agent-persona) - 面向 DSH 的多工作区与会话系统提示词人设分发插件：按路径前缀、精确或正则规则注册独立 `agent-persona` 系统分段，支持 `append`/`replace` 注入、AI 调优与版本历史回溯（Apache-2.0 许可，源码安装须先构建且需 Node.js 22.19+）。
+- [dsh-assist](https://github.com/a740411040/dsh-assist) - DSH 角色切换、本地长期记忆与可控主动聊天插件：内置默认「白饭鱼」角色包、短期工作交接检查点及重启恢复机制（MIT 许可，附带 `SKILL.md`，主动闲聊须由用户显式开启）。
+- [xiaofeiyu](https://github.com/niatheelf777/xiaofeiyu) - 「小肥鱼」Gemma 4 分阶段五滑条口语外挂与气泡对话引擎：思考与写代码保持零 LoRA 原生能力，仅在输出 IM 短气泡区间动态注入五维口语权重，内置网页调音台、`@xiaofeiyu/dsh-plugin` 与 `E4B` 翻译代理（Apache-2.0 许可，本地部署须自备显卡或 Colab 并另行拉取模型权重）。
+- [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) - 「鲸迹 · Whale Trail」DSH 海洋图鉴与互动伴随插件：跨天对话培育珊瑚、Agent 协作引来 160 种像素生物，支持年度航海护照、3D 预览及 ASCII 海洋模式（代码 MIT，原创鲸鱼娘与徽章像素美术保留权利且禁止未经授权商用）。
 
 ## 记忆与成长
 
@@ -92,6 +104,10 @@ A curated list of Whale Girl / DeepSeek-chan resources: character assets, person
 - [dsh-hippocampus](https://github.com/kianajunjie/dsh-hippocampus) - 面向养成型伴侣机器人的海马体记忆层（提供 DSH 插件、HTTP 服务与 CLI）：实现事件编码、情绪加权遗忘、联想召回与元记忆遗忘表达（MIT 许可）。
 - [feiyuos-memory-graph](https://github.com/YeStarOne/feiyuos-memory-graph) - 零原生依赖的 DSH QQ 机器人「大肥鱼好记性」长期知识图谱与向量召回插件，附本地图谱可视化网页与 HTTP 侧车（MIT 许可，须搭配 OneBot / QQ 通道使用）。
 - [feiyu-brain](https://github.com/fangqiuci/feiyu-brain) - 平台无关的「大肥鱼大脑」内核与 DSH 插件：以人设驱动情绪、记忆、意识流与学习归因，提供 `qq-bridge`、腾讯官方 Bot 与通用传输适配器（MIT 许可，不含默认角色卡，腾讯官方通道须自行联调）。
+- [DSH-a-complete-life-for-every-fish](https://github.com/zhugeweimu/DSH-a-complete-life-for-every-fish) - 「给所有的肥鱼一个完整人生」SQLite 图谱与向量记忆 HTTP 服务及配套 DSH 工具插件（分独立记忆服务 A 与 DSH 工具外壳 B），帮助跨会话与上下文压缩后找回长期记忆（Apache-2.0 许可，完整向量检索须本机运行嵌入服务）。
+- [dsh-companion-room](https://github.com/emjlcomcn-tech/dsh-companion-room) - 「DSH 角色小屋」Three.js 3D 房间、城市通勤街景、求职作息与 QQ/心声联动插件：可按工作区记忆生成日程并于局域网移动端查看（代码 MIT，内置大肥鱼模型与贴图按「不想待在银河系」授权随包使用）。
+- [dsh-fish-travel](https://github.com/Liyo-2/dsh-fish-travel) - 「鱼邮」DSH 自主旅行手账与明信片插件：角色根据本地人设规划站点、扩写日记、绘制纪念图并与桌宠气泡联动（MIT 许可，使用宿主配置模型且行程坐标为模型估算示意）。
+- [fish-sessionless](https://github.com/mochi-fish/fish-sessionless) - 陪伴型 DSH 角色「大肥鱼」的去会话（sessionless）参考架构仓库：提供跨端桥接、`fish-ledger` 证据账本、纯函数受众权限门、身份 Schema 与开放评测集（MIT 许可，含多包工作区源码）。
 
 ## QQ 生活
 
@@ -117,6 +133,11 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [dafeiyu-life-qq](https://github.com/le12377/dafeiyu-life-qq) - 「大肥鱼的一生」QQ AI 伴侣全栈方案与纯标准库 Web 控制台：整合 AstrBot、LLBot / NapCat、本地声音克隆、生图、长期记忆与 Agent 部署 Skill（MIT 许可，须自备 QQ 小号及第三方协议端并留意对应组件许可）。
 - [qqbot-plugins](https://github.com/qqbot-hub/qqbot-plugins) - 面向「SnowLuma + qq-bridge + DSH」QQ 机器人链路的零依赖 MCP 插件市场：提供 50 个插件 / 84 个工具，涵盖群管、长期记忆、语音、画画与互动小游戏（MIT 许可）。
 - [Wizard-CY/dafeiyu](https://github.com/Wizard-CY/dafeiyu) - 自托管 QQ AI 伴侣「大肥鱼」集成方案（基于 AstrBot + NapCat 与 18 个自研 `dafeiyu_*` 插件，附控制中心与测试集）：代码与内含 AstrBot 源码按 AGPL-3.0 发布，Releases 完整包内含 NapCat（Limited Redistribution License 禁止商用）且须自备 QQ 9.9.36 小号。
+- [z7k3/DaFeiYu](https://github.com/z7k3/DaFeiYu) - 基于 `Banan1cee/whale_girl` 维护的 Windows 微信大肥鱼改良分支：叠加 Bing/360 双源联网检索、时效统计事实校验、微信窗口屏幕外静默发送、语音送达数据库核对、群聊仲裁与 BM25 RAG 知识库（AGPL-3.0-only 许可，面向 Windows 10/11 与微信 4.x 且仓库内含桌面启动器与 Inno Setup 打包工具）。
+- [dsh-dafeiyu-deploy](https://github.com/xiangshazaosha/dsh-dafeiyu-deploy) - 面向 DeepSeek Harness 的大肥鱼按需检查与部署 Skill（覆盖桌宠、NapCatQQ OneBot v11 网关、语音与 Breeze CPP / RVC 翻唱模块）：仓库原创内容采用 CC0-1.0 许可，随附十一款 `.breeze` 音色预设适用 Breeze TTS 2 研究与非商业条款且不内含模型权重。
+- [dsh-aurabot-cola](https://github.com/cola0405/dsh-aurabot-cola) - 面向 DSH 的模块化 QQ 伴侣插件「Aurabot · 大肥鱼」：通过 SnowLuma / OneBot v11 接入私聊与群聊，拆分人格、心情、记忆、空间、B 站与语音扩展模块且总开关与试运行默认安全隔离（MIT 许可，须自行配置网关与模型）。
+- [qq-dsh-deployer](https://github.com/AnsoNeko/qq-dsh-deployer) - 大肥鱼 QQ 部署助手（Electron + React + TypeScript 桌面工具）：集中检测与部署 DeepSeek Harness 官方桌面版、SnowLuma 与 QQ Bridge 并支持令牌自动带入（MIT 许可，依赖运行时自行拉取外部服务与运行库且源码构建须先编译）。
+- [Dream-of-July/dafeiyu](https://github.com/Dream-of-July/dafeiyu) - 面向 QQ 群聊的独立「大肥鱼」AI 群友 Harness（macOS 优先，提供 Windows / Linux / NAS 预览与 OneBot 11 适配器）：代码 MIT 许可，内含角色展示图像不适用 MIT 且不随库分发受限制的 `@snowluma/sdk`。
 
 ## 微信与多平台接入
 
@@ -139,6 +160,12 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [dsh-we-whalegirl](https://github.com/gzyy111/dsh-we-whalegirl) - 自建微信 / QQ「鲸鱼娘」Python 侧车机器人的 DSH 控制面插件：提供进程托管、同源代理与 9 个对话指挥工具（MIT 许可，仓库不含机器人本体源码、模型权重与表情包）。
 - [whereamizzz/dafeiyu](https://github.com/whereamizzz/dafeiyu) - 本地运行的 Windows 桌面微信群聊「大肥鱼」控制台（FastAPI + UIA 自动化 + 数据库轮询）：包含发言评分门禁、人格心情、本地 SQLite 记忆与三层看门狗（MIT 许可，无协议逆向但须保持桌面微信可见并使用小号，留意客户端自动化风险）。
 - [dsh-imessage](https://github.com/ChenChenyaqi/dsh-imessage) - 面向 macOS 原生 iMessage 的 DSH 通道插件：只读轮询 `chat.db`、支持 HEIC 图片转码、引用回复与可选「大肥鱼」人设预设（MIT 许可，仅支持 macOS 并须通过白名单控制收发范围）。
+- [xiaoai-dayu-home](https://github.com/jio-demon/xiaoai-dayu-home) - 将小米小爱触屏音箱 LX04 改造为 3D「奶油海盐小屋」AI 鲸鱼娘大肥鱼桌面伴侣的开源套件（Kotlin + Node.js/React + 离线唤醒与记忆宫殿，MIT 许可，实体运行依赖 LX04 硬件并附 PC 模拟调试模式）。
+- [xiaoai-lx04-diy](https://github.com/sssssjw11/xiaoai-lx04-diy) - 小爱触屏音箱 LX04 多模块副屏 DIY 全家桶：集成黑胶音乐副屏、StreamDeck 控台、硬件监控、番茄钟及大肥鱼 / Model Muses 桌面伴侣屏与语音控制（代码 MIT，内含 Model Muses 等角色立绘按 CC BY-NC-SA 4.0 与各自原作者非商业条款受限，需配合 LX04 设备与 Windows 桥接使用）。
+- [jing-chan-os](https://github.com/easychen/jing-chan-os) - 「小鲸同学 · JingChanOS」DSH 插件与随身虚拟手机扩展：集成 Q 版桌宠、免提语音通话、白噪音/Lo-Fi 专注工作台、Panime 动态壁纸、`workspace` 创意工坊及局域网/公网穿透手机端配对（Node 服务端与工坊规范 MIT，Flutter 前端产物 `web-dist/` 与 Android APK 闭源维护且限个人非商业使用，插画与品牌版权归各自作者所有）。
+- [dsh-pocket](https://github.com/xiazhuo123456789/dsh-pocket) - 面向 DSH 的 Android 手机端远程控制客户端（Kotlin + Jetpack Compose）：支持局域网 / Cloudflare Tunnel 配对发任务、审批控制并内置 106 段离线「大肥鱼」桌宠动画（代码 MIT，`dist/` 随附 APK 且内置 `dsh-pet` 转换动画遵循 CC BY-NC-SA 4.0 非商业使用）。
+- [oldhan13/dsh-dafeiyu](https://github.com/oldhan13/dsh-dafeiyu) - 面向 Windows 的「大肥鱼」WinForms 几何绘鱼常驻伴侣与 QQ/MCP 接管方案：将桌面鱼窗与 `dsh-onebot-qq` 通道接入同一份纯文本人格和 `dsh-ledger-memory` 台账并支持 Windows MCP 键鼠操作（MIT 许可，依赖 Node.js 22.15+、DSH 0.2.x 及可选 NapCat/SiliconFlow）。
+- [dsh-whale-commands](https://github.com/spinoi-code/dsh-whale-commands) - 面向 DeepSeek Harness 微信通道的斜杠命令与兼容垫片插件：宿主侧无感执行 `/ctx` 上下文统计、人设/模型切换、用量查询及定时问候并补全 DSH 0.2 通道兼容（AGPL-3.0 许可）。
 
 ## 平台生活与内容理解
 
@@ -158,6 +185,9 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [dsh-deepmoyu](https://github.com/pyyxzi/dsh-deepmoyu) - 「DeepMoYu 鲸鱼摸鱼」DSH 插件（衍生自 `dsh-bili-scroll`）：让鲸鱼娘按作息自主逛 B 站、读字幕、写日报，并可经授权发评论、动态、私信或生成视频（代码 MIT，角色素材说明见 `docs/ASSETS.md`）。
 - [dsh-bilibili-dafeiyu](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) - 「大肥鱼的 B 站与抖音工作台」DSH 插件（基于 `dsh-bili-pond` 衍生）：统一管理 B 站与抖音视频发现、楼内评论巡检、弹幕互动与可溯源经历记忆（代码 MIT，抖音功能须按官方指南安装抖音开放平台 CLI 与 Playwright 并注意账号风控）。
 - [astrbot-fish-capabilities](https://github.com/FigaroGao/astrbot-fish-capabilities) - 「小鲸」AstrBot 大肥鱼能力扩展与 DSH 桥接套件：支持 B 站搜索阅读、主动私聊、意图接话、上下文压缩、分类表情与 Termux QQ 掉线恢复（AGPL-3.0 许可，可选平台能力默认关闭）。
+- [dafeiyu1314520/dsh-douyin-agent](https://github.com/dafeiyu1314520/dsh-douyin-agent) - 基于 `LockyBee/dsh-douyin-agent` 迭代的 DSH 抖音自主刷片插件：在专用 Edge 中采样视频故事板、弹幕与转写并扩展自动问候、静默观看与 MiMo/MiniMax 可选音频（MIT 许可，附带多份 MIT 媒体适配源码并在 Windows 下需自备 Node 22.13+ 与手动登录抖音）。
+- [dsh-bili-whale-dashboard](https://github.com/Cansiny0320/dsh-bili-whale-dashboard) - `dsh-bili-whale` 配套可视化管理后台与 DSH 插件：查阅B站日记与时间线、审阅回复、调整作息与人设配置（MIT 许可，源码安装须先运行构建脚本且依赖配套的 `dsh-bili-whale` 数据）。
+- [dsh-bili-faship](https://github.com/Faust-sudo/dsh-bili-faship) - 「鲸鱼娘视频工坊」DSH B 站全流程自动化制片插件：由 Agent 构思分镜、合成配音与逐帧渲染、硬闸门自审并生成投稿包（代码 MIT 许可，内含程序合成 CC0 音效，真发投稿默认关闭并在触及 B 站风控时停止不自动过码）。
 
 ## 直播与游戏
 
@@ -180,6 +210,9 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [feiyuos-stardew-ai-farmer](https://github.com/YeStarOne/feiyuos-stardew-ai-farmer) - 「大肥鱼玩星露谷物语」AI 自主农场工程：包含多游戏日无人值守脚本、自研 `BehaviorBridge` / `CheatBridge` SMAPI Mod、技能卡沉淀与攻略研究笔记（MIT 许可）。
 - [dafeiyu-live](https://github.com/yushui2022/dafeiyu-live) - 本机运行的 Q 版「大肥鱼」B 站 AI 主播套件：整合 35 条 ComfyUI + MiniMax-H3 透明 WebM 动作、本机 Qwen3-TTS 语音、弹幕桥接与 OBS 浏览器源舞台（代码 MIT，角色形象遵循 CC BY-NC-SA 4.0 禁止商用，主要适配 Apple Silicon macOS）。
 - [dsh-live-studio](https://github.com/XiaoZheBrother/dsh-live-studio) - DSH 虚拟主播与 Live2D 表演插件：集成 B 站弹幕合并、语音回复、花费/礼物账本及基于 `jingyu-live2d-agent` 开源组件的内置透明舞台（代码 MIT，开发预览阶段，Live2D 模型与 Cubism Core 须另行自备）。
+- [dsh-pet-douyin-live](https://github.com/liuzhengming/dsh-pet-douyin-live) - 面向 `dsh-pet` 的抖音直播间弹幕与礼物联动插件：通过匿名 Edge 采集直播间聊天区消息并驱动大肥鱼桌宠气泡回复与 Edge TTS 朗读（MIT 许可，不接触抖音私有协议且须本机开启 Edge）。
+- [fish-live](https://github.com/mochi-fish/fish-live) - 让 DSH 里的大肥鱼开播的直播插件：整合 B 站弹幕姬、实时语音通话、OBS 透明舞台与控制台，支持边直播边运行游戏联动（MIT 许可，需自行准备直播舞台模型与语音后端）。
+- [dsh-game-agent](https://github.com/XiaoZheBrother/dsh-game-agent) - 让大肥鱼及 DSH Agent 自主游玩修改版《红警 2》网页接口、解说并接受观众指令的游戏指挥部插件（主插件 MIT，内含派生 `adapters/ra2` 补丁遵循 GPL-3.0-or-later，依赖外部适配网页客户端且不含原版游戏素材）。
 
 ## 桌宠与皮肤
 
@@ -199,7 +232,7 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) - 把 DSH Web 默认的「Deep Diving...」状态换成 1379 条梗，带打字机特效、昼夜渐变、弹幕、五套外观主题与四个鲸尾动作。
 - [dsh-pet-live2d](https://github.com/A8Chann/dsh-pet-live2d) - DSH Web GUI 的 Live2D 桌宠：可拖动、跟随鼠标，跟着会话状态换动作与表情，右键面板可换装。
 - [DSH-L2D](https://github.com/tequed232/DSH-L2D) - DSH 工作区接入 Live2D 模型的方案：插件、MCP 服务与渲染器组成，可供桌宠与形象展示复用。
-- [opencode-deepseek-chan](https://github.com/daemon1s/opencode-deepseek-chan) - 跨生态参考：OpenCode Desktop 的鲸鱼娘动态视频背景与赛博玻璃拟态主题。
+- [opencode-deepseek-chan](https://github.com/ydaemon/opencode-deepseek-chan) - 跨生态参考：OpenCode Desktop 的鲸鱼娘动态视频背景与赛博玻璃拟态主题。
 - [deepseek-chan-plugin-for-dsh-with-KR](https://github.com/noire113-dev/deepseek-chan-plugin-for-dsh-with-KR) - 跨语言参考：韩语界面的 DSH 鲸鱼娘插件，带 Live2D 形象、桌面行走与语音。
 - [dsh-fish-buddy](https://github.com/Yuuyuko-uu/dsh-fish-buddy) - 鱼搭子：桌面小鲸鱼挂件 + DSH 插件，提供语音送话、陪看字幕、游戏弹幕与截图。
 - [kurocat](https://github.com/qianyiai/kurocat) - 开源桌面打字宠物与 OBS 悬浮层（Bongo Cat 平替，Tauri + Rust + MCP）：多款角色皮肤，含大肥鱼皮肤（附 MIT 许可）。
@@ -245,6 +278,48 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [FlytoMAYDAY80/dsh-pet](https://github.com/FlytoMAYDAY80/dsh-pet) - 原 `dsh-external` 组织开源的独立 Electron 悬浮鲸鱼桌宠（主要提供 macOS Apple Silicon 发行包）：通过只读接口实时响应 DSH 5 种会话状态并支持 `custom/` 目录零代码换肤（MIT 许可）。
 - [dsh-fish-home](https://github.com/Yuuyuko-uu/dsh-fish-home) - 「鱼鱼窝」DSH 插件：将独立 Three.js 3D 房间「大肥鱼的小日子」双向接入 DSH 会话，支持房间内打字对话、同步生活数据、回忆簿与画画工具（采用「Yuuyuko-uu 插件许可 1.2」，派生再分发须保留署名与同许可；须搭配独立房间前端并保持目标会话开启）。
 - [kenq1145/deepSeek-pet](https://github.com/kenq1145/deepSeek-pet) - 「Whale-chan · 鲸鱼娘」Windows 需求驱动骨骼桌面宠物（Electron + Three.js，60 FPS 分层骨骼与弹簧物理）：基于四种内驱需求自主行动并支持抓拎丢抛与可选 DeepSeek 对话（代码 MIT，角色美术与 Live2D 示例分别归作者及 Live2D Inc. 条款所有，不包含在代码 MIT 许可内）。
+- [OpenCareEyes](https://github.com/Odyphus/OpenCareEyes) - 离线 Windows 蓝色大肥鱼桌宠与护眼休息提醒软件（PySide6，支持 30 种大肥鱼动作与白鼬伙伴切换、全屏避让及屏幕调暗，Apache-2.0 许可并附 `THIRD_PARTY_NOTICES.md`）。
+- [shenshen-codex-pet](https://github.com/schrieeeffer/shenshen-codex-pet) - 「深深桌宠（Shenshen Pet）」Windows 独立桌宠暨 ChatGPT/Codex 自定义宠物包：统一绘制 8×11 动画精灵表并标注 AI/人工制作与原作者授权（代码 MIT，视觉素材 CC BY-NC-SA 4.0 禁止商用）。
+- [dsh-pet-so1-interactions](https://github.com/so1lab/dsh-pet-so1-interactions) - 为 `dsh-pet` 0.4.15 扩展桌面交互玩法的插件：以独立内容寻址运行副本叠加隔空手势、鼠标/窗口/文件收纳互动并沿用原版对话与记忆（仅支持 Windows x64 并须在同一 DSH profile 安装原版 `dsh-pet`）。
+- [Codex-dafeiyu](https://github.com/bianbian-666/Codex-dafeiyu) - 基于 `dsh-pet` 与 `GPT-Niang` 适配的 Codex 独立 Windows 大肥鱼桌宠：支持 111 个透明动画、Codex 额度监测、DDL 便签、WSAD 跑动与对话（原创修改遵循 MIT-NC 禁止商用，上游动画与素材保留各自非商业许可且仅支持 Windows x64）。
+- [baifanyu-xiaolongnv](https://github.com/3108944309zpc-ctrl/baifanyu-xiaolongnv) - 基于 `LIN428924379/baifanyu` 获原作者许可制作的 Android 衍生桌宠：新增「GPT 小龙女」第二角色、双人互动小剧场与屏幕底边趴靠（代码 MIT，角色立绘与音频资产排除在 MIT 外且限个人非商业使用）。
+- [Baifanyu-For-Win](https://github.com/duhaoze2007/Baifanyu-For-Win) - 「白饭鱼」原生 C++ Windows 桌面移植版：轻量免账号离线运行、支持边缘趴靠与悬停时钟气泡（代码 MIT，沿用 `baifanyu` 原作者非商业角色与美术资产）。
+- [deepfish-desktop-pet-android](https://github.com/fvfpq/deepfish-desktop-pet-android) - 移植自 `deepfish-desktop-pet` 的原生 Kotlin Android 蓝色大肥鱼悬浮窗桌宠：支持 36 种帧动画与生理时钟、加密 Key 存储及悬浮窗对话（代码 MIT，内置原项目角色立绘公开分发须自行核对素材授权）。
+- [opencode-dafeiyu](https://github.com/49vxn/opencode-dafeiyu) - 面向 OpenCode、Freebuff 与 Claude Code 会话状态的像素大肥鱼桌面挂件：以只读数据库/脚本监听驱动 89 种像素动作与多开分栏展示（代码 MIT，像素精灵与演示图采用 CC BY-NC-SA 4.0 禁止商用，面向 Windows 10/11）。
+- [dsh-whale-girl](https://github.com/nickkkkkk123123/dsh-whale-girl) - 「鲸鱼娘·灵动挂件」DSH 桌面版与 Web 端通用悬浮挂件：集 DeepSeek 余额/峰谷/上下文监控、绳摆甩抛物理、中键弹弓、拖尾与 DeepSleep 休眠态于一体（MIT 许可）。
+- [DaFeiYu-ZhuoChong-Alpha](https://github.com/kiven72/DaFeiYu-ZhuoChong-Alpha) - 基于 `Pal-AI-Lab/Coopanion` 早期分支构建的 Windows 离线大肥鱼桌宠：剥离联网对话与语音依赖，提供 8 套配色网格弹簧动画、抛掷互动与开机自启（代码 MIT，贴图与品牌标志按 `THIRD_PARTY_NOTICES.md` 受限）。
+- [dsh-whale-maid-mascot](https://github.com/yefeng7531/dsh-whale-maid-mascot) - 面向 DSH Web 界面的鲸鱼娘页面吉祥物插件：支持三套透明 PNG 立绘切换、分区触摸与好感度、拖拽物理及独立会话划词解释面板（代码 MIT，立绘来源于上善无形并遵循 CC BY-NC-SA 4.0 非商业使用）。
+- [dafeiyu-pet-android](https://github.com/LUOSHUI319/dafeiyu-pet-android) - 移植桌面版 `dsh-whale-pet` 与 `vlln/whale-girl` 动作语义的 Android 离线大肥鱼桌宠：含 95 个自适应包围盒动作、捏合缩放与 9 套可选桌面图标（代码 MIT，继承上游角色与动画素材且明确禁止商业用途）。
+- [dsh-whale-desktop-launcher](https://github.com/HUITianYi/dsh-whale-desktop-launcher) - 带鲸鱼娘动态托盘与启动插画的 DeepSeek Harness 轻量 Windows 启动器与单实例托盘控制工具（代码 MIT，内含派生角色位图按 `ASSET_LICENSE.md` 采用 CC BY-NC-SA 4.0，仅支持 Windows）。
+- [bjtu-fatfish-pet](https://github.com/LYF2005/bjtu-fatfish-pet) - 「北交大肥鱼」基于 `big-blue-fish-desktop-pet` 的校园学业定制版（.NET 10 + Node.js）：结合本地 4B 模型 OCR 读屏陪伴与作业 DDL/课表/空教室学业中心（Apache-2.0 许可，源码通过 Git LFS 追踪 FFmpeg 且遵循 `THIRD-PARTY.md` 各组件条款）。
+- [dsh-dafeiyu-hd](https://github.com/readyplayer-qi/dsh-dafeiyu-hd) - 面向 `dsh-pet-live2d` 的 1280×720 超分「大肥鱼」高清动作与女儿口吻台词包：含 Real-ESRGAN 超分脚本、4096 贴图及完整上游署名链（全部遵循 CC BY-NC-SA 4.0 禁止商用，须配合 `dsh-pet-live2d` 使用）。
+- [big-blue-fish-companion](https://github.com/DFZH-user/big-blue-fish-companion) - 基于 `Bai-Cute/big-blue-fish-desktop-pet` 的陪玩改造版桌面宠物：保留本地 4B OCR 读屏陪伴与 106 段动作并加入语音与图片气泡打磨（Apache-2.0 许可，仅支持 Windows 与 Linux 并须另行下载本地模型权重）。
+- [deepseek-DesktopPet-Shimeji](https://github.com/nayru77mi/deepseek-DesktopPet-Shimeji) - Electron Windows 余额可视化小鲸鱼桌面宠物：以血条、暴击飘字与连击反馈实时映射 API 扣费，支持像素级点击穿透与本地端口对话结算汇报（MIT 许可，须自备 DeepSeek API Key 且限 Windows 使用）。
+- [rice-loving-whale](https://github.com/touche-s/rice-loving-whale) - Q 版女仆鲸鱼娘双栖桌宠（Electron 桌面宠 + `dsh-plugin` / `dsh-pet-launcher`）：监听 DSH 事件或通用 Hooks 显示思绪气泡、吃白饭成长养成与 DPAPI 加密记账对话（MIT 许可）。
+- [dsh-whale-girl-live2d-custom](https://github.com/3Asterism/dsh-whale-girl-live2d-custom) - 基于 `Andersen216/dsh-whale-girl-live2d` 的定制鲸鱼娘 Live2D 网页桌宠插件：融合羁绊好感、压缩版「蓝色大肥鱼」表情包与余额提醒（代码 MIT，Live2D 模型遵循上善无形 / ZipZipPipe / 氵六青 CC BY-NC-SA 4.0 非商业限制，表情包按赤风RED条款非商业随包）。
+- [dsh-ventus-whale](https://github.com/meto-ventus/dsh-ventus-whale) - 面向 DSH Web UI 的蓝色 3D 虎鲸桌宠插件：基于 DeepSeek 鲸鱼轮廓在角落实时游动，支持拖拽旋转、360° 翻转与悬停快捷面板（MIT 许可）。
+- [dsh-deepsea-echo](https://github.com/cshengyi023-collab/dsh-deepsea-echo) - 「深海回响」明日方舟 PRTS 风格 DSH 启动动画插件：结合全息锁定界面、4 套程序合成配乐与鲸鱼娘开屏立绘（代码 MIT，派生立绘遵循上善无形 / ZipZipPipe / Small-tailqwq 的 CC BY-NC-SA 4.0 禁止商用）。
+- [dsh-plugin-whale-pet](https://github.com/Yifffan/dsh-plugin-whale-pet) - 面向 DSH 窗口的六态陪伴小鲸鱼插件：严格区分正常完成与取消/报错并兼容英/中与低动态无障碍设置（代码 MIT，内置 6 张 DeepSeek 原创鲸鱼贴图独立受 `ASSETS-LICENSE.md` 原权利方条款约束且不支持第三方提取再分发）。
+- [rongzi5/dsh-whale-pet](https://github.com/rongzi5/dsh-whale-pet) - 基于 Three.js 打造的 DSH 网页常驻 3D 虎鲸桌宠与对话插件：贴合轮廓拖拽、边缘栖息睡眠并支持模型对话与子代理任务派发（MIT 许可，附带原虎鲸视觉参考致谢）。
+- [dsh-plugin-pet-rs](https://github.com/HuanLinOTO/dsh-plugin-pet-rs) - 纯 Rust 原生实现的跨平台 DSH 5 态像素鲸鱼桌宠（`winit` + `tiny-skia` + `softbuffer`）：通过只读双 SSE 实时跟随会话并提供透明置顶窗与托盘控制（AGPL-3.0 许可，无预编译 Actions 产物须自行 Cargo 构建）。
+- [dsh-whale-bongo](https://github.com/MeteorNOX/dsh-whale-bongo) - 面向 DSH 的 QQ 弹弹类 Bongo Cat 按键挂件与桌宠（`dsh-bongo-fish` 独立重置版）：含真实键位双手指动画、音乐律动模式与透明点击穿透（代码 MIT，内置 `Kenney` CC0 音效与仓库自带小窗 helper）。
+- [dsh-web-whale-maid](https://github.com/AcidGr/dsh-web-whale-maid) - 面向 DSH Web 端的高清 8 动作女仆鲸鱼娘饥饿养成挂件：以 30K Token 饱腹池、四档米饭投喂及复古木橱抽屉界面关联近 5 小时任务评语（MIT 许可）。
+- [dsh-blue-whale-maid](https://github.com/yutoys/dsh-blue-whale-maid) - 面向 DSH Web 的蓝鲸女仆状态提醒与计费插件：在宿主侧代理余额与当前会话花费核算，前端不触碰密钥并适配多态提醒动画（MIT 许可，定价引擎衍生自 `bpc-oss/dsh-web-billing`）。
+- [Gjs9178U/dsh-pet-indesktop](https://github.com/Gjs9178U/dsh-pet-indesktop) - DSH Web 右下角手绘风格大肥鱼页面挂件：支持 8 种配色皮肤切换、位置记忆与固定/漂移呼吸摆动并含完整纯函数测试矩阵（BSD-3-Clause 许可，八张立绘由仓库所有者提供并带有 `OleapCrow` 画师标记）。
+- [dsh-Obsidian-Prism](https://github.com/Neflibata02/dsh-Obsidian-Prism) - 移植自 `RMvdesi/obsidian-prism` 的 DSH 原生光学界面、2D 流体热力首页与五层叠塔鲸鱼像素桌宠插件（GPL-3.0-only 许可，遵循完整传火合规与致谢声明）。
+- [Er1c0v0/dsh-whale-pet](https://github.com/Er1c0v0/dsh-whale-pet) - 面向 DSH Web 的抱枕鲸鱼娘陪伴插槽插件：支持亮暗设置、降动态模式与工作/等待/休眠帧状态反馈（代码 MIT，角色插画采用 CC BY 4.0，从源码安装须先运行构建脚本）。
+- [GHSYES/dsh-whale-girl-pet](https://github.com/GHSYES/dsh-whale-girl-pet) - 基于独立 Electron 透明置顶窗的 Windows 鲸娘像素桌宠（DSH 插件）：实时映射 22 个动作并支持戳脸/挠痒彩蛋与 Ctrl 拎起拖拽（代码 MIT，22 个像素动作取自 `lhh010/dsh-ui-whale` 并保留 BSD-3-Clause 版权声明，限 Windows 且首次需准备 Electron 运行时）。
+- [D70w/dsh-dfy](https://github.com/D70w/dsh-dfy) - 融合分层骨骼待机渲染与 22 段透明 WebM 的大肥鱼 DSH 桌宠插件：提供网页免安装交互演示与表情/工具动作联动（代码 MIT，角色立绘与动作基于上善无形设定并按 CC BY-NC-SA 4.0 分发，源码使用须先构建）。
+- [whalegirl-deskpet](https://github.com/wei125775-lab/whalegirl-deskpet) - 跟随 Claude Code（PetPet）与 DSH 干活的鲸鱼娘双平台 Windows 桌宠：自动兼容独立自研渲染与 `@linxin666/dsh-pet` 挂载模式（MIT 许可，渲染时序参考 Apache-2.0 组件并限 Windows x64）。
+- [dsh-dafeiyu-mac](https://github.com/yifulin114514143/dsh-dafeiyu-mac) - 面向 macOS 的原生透明桌面大肥鱼伴侣（移植自 `nolodjska/dsh-dafeiyu`）：通过 DSH 插件启停并原生适配多工作区状态展示（代码 MIT，沿用 `QCYTSN/ds-local-pet` 运行帧素材且不适用代码 MIT 许可，仅支持 macOS）。
+- [FenyxHuang/dsh-desktop-pet](https://github.com/FenyxHuang/dsh-desktop-pet) - 以圆形水位可视化 DeepSeek 余额的 DSH 壳层鲸鱼挂件：跟随智能体思考/执行/报错状态触发跳跃与下潜互动并带独立 Typert 服务契约（MIT 许可）。
+- [dsh-plugin-whale-soulmate](https://github.com/JasperGuWP/dsh-plugin-whale-soulmate) - 模块化 DSH AI 伴侣「Soulmate」与多皮肤透明视频桌宠：整合 LLM Wiki 星图记忆、五道隐私防线、自主意图决策与微信/QQ 跨端桥接（代码 MIT，Q 版皮肤与角色头像需保留 `NOTICE.md` 署名且直接从源码仓库安装须先构建浏览器脚本）。
+- [dsh-plugin-mimi](https://github.com/mekos2772/dsh-plugin-mimi) - 鲸鱼娘「Mimi」PySide6 桌面助手与 DSH 伴学插件：集便签、三步拆任务、番茄专注、本地目录一键分类整理、换装及可选 Windows Computer Use 于一体（MIT 许可，包含大量生成的换装帧资产并需 Python 3.11+ 与 PySide6）。
+- [dsh-dafeiyu-pet](https://github.com/lilulj/dsh-dafeiyu-pet) - 不依赖 `dsh-dafeiyu` 的独立 Windows 大肥鱼桌宠 DSH 插件：内置 104 个 `dsh-pet` 转换动作、msedge-tts 本地语音及余额查询（代码 MIT，现行角色帧源自 MIT 版 `dsh-pet` 并在 `legacy/` 存档受限原帧，仅支持 Windows x64）。
+- [dsh-stamina-pet](https://github.com/theskywilldawn/dsh-stamina-pet) - 「大肥鱼体力条 · 小星辰」会话双体力条与纯手写 Canvas Live2D 桌宠：以连续思考重复监测注意力塌缩并设计完整四文件会话传承归档流程（基于 `Pal-AI-Lab/Coopanion` 以 AGPL-3.0-or-later 发布，不含 `.moc3` 与预设音频，内嵌站酷快乐体及上游贴图按各自声明保留署名与非修改条款）。
+- [dleaf6211-hash/dsh-whale-pet](https://github.com/dleaf6211-hash/dsh-whale-pet) - 浏览器右下角鲸鱼娘与 Windows 置顶木牌双形态同步桌宠：支持真实账单差值、19 句预合成语音播报、跨午夜免打扰与低余额提醒（MIT 许可，Windows 桌面态依赖 PowerShell + WPF）。
+- [live2d-renderer-plugin](https://github.com/canyueY/live2d-renderer-plugin) - 「肥鱼 Live2D 模型渲染插件」绑定外部 `MurasamePet Lite` PyQt/Cubism 渲染器的 DSH 控制与语音桥接插件（AGPL-3.0-or-later 许可，限 Windows 10/11 且须另行从 Releases 下载配套桌宠运行包）。
+- [dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) - 「鲸鱼工位」Go 原生 Win32 逐像素透明像素鲸鱼办公室桌面宠物：六席位会话状态、12 种帽子、子代理小鲸鱼、边缘叠罗汉、家具拖拽装修与 7 套节日主题（MIT 许可，含自研像素资产与 Fusion Pixel 字体并限 Windows 使用）。
 
 ## 语音与歌声
 
@@ -259,6 +334,9 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [DeepFish-voice](https://github.com/ICEAXEMAN/DeepFish-voice) - `Rockau/DeepFish-desktop-pet` 的日语语音分支（含 529 条预录日语台词与本机 GPT-SoVITS 实时合成、C++ D3D11 离屏 Live2D 渲染器与 DSH hooks）：代码采用 PolyForm Noncommercial 1.0.0 禁止商用，不含神宫凉子 Live2D 模型、Cubism SDK 及 GPT-SoVITS 底模（须另行按原渠道自备）。
 - [dsh-pet-voice-fishy](https://github.com/bbfang2025-cyber/dsh-pet-voice-fishy) - 「大肥鱼语音」DSH 桌宠播报插件：监听 `dsh-pet` 气泡并结合 414 条原声台词池优先播报，支持在线 Breeze 与离线 sherpa-onnx VITS 女声兜底（MIT 许可，离线模型首次运行按需下载）。
 - [dsh-singinglab](https://github.com/luckui/dsh-singinglab) - 「大肥鱼唱歌实验室」DSH 壁纸音乐播放器与学歌插件：内嵌 Applio/RVC 歌声训练管线及逐字歌词/音高编辑器，支持角色本机学歌与调音演唱（MIT 许可，内含 `engine/applio/` 组件及歌声底模训练须自备并留意各自许可）。
+- [dsh-dafeiyu-dot](https://github.com/wz20/dsh-dafeiyu-dot) - 「大肥鱼 · dot」DSH 一体化角色、情绪语音与记忆陪伴插件：整合 VoiceStudio / BreezeBlue 情绪合成、Markdown 记忆宫殿、NapCatQQ 互动及半双工语音通话（代码 MIT，公测阶段，接驳 Breeze TTS 2 音色与外部服务须遵守研究及非商业条款）。
+- [dsh-dafeiyu-emotion](https://github.com/LiDu-china/dsh-dafeiyu-emotion) - 「大肥鱼 · 情绪耳朵」DSH 本地语音识别与语气情绪感知伴侣插件：在本地分析语速/音高/唤醒度，按情绪调整回复口吻并驱动 Piper / Edge TTS 自动应答（MIT 许可，音频不上传但桌面动作联动需另配 `dsh-dafeiyu`）。
+- [Deepseek-Chan_Synth](https://github.com/Fourdotszc/Deepseek-Chan_Synth) - 「鲸鲸合成器」离线拟物 DDSP 声码器与“哦鲸鲸”情绪发声工作台：Tauri 桌面调音软件配合 ONNX 表演模型、PyTorch 训练工具与独立 DSH `jingjing_call` 插件（代码 MIT，已内置训练模型且音频在本地实时合成）。
 
 ## 框架与工具
 
@@ -274,12 +352,17 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [agent-home](https://github.com/zanllp/agent-home) - 面向 AI Agent 自主控制的 3D 公寓交互环境（提供 HTTP 服务、Node CLI、浏览器实时视图、5 套角色服装及 `SKILL.md` 接入说明）；代码采用 MIT 许可，3D 角色与家具模型涉及 CC BY-NC-SA 4.0 参考链及 Tripo 生成条款，公开或商用复用前需自行核验合规。
 - [blue-whale-agent](https://github.com/whiteball-shiro/blue-whale-agent) - 基于 `deepseek-whale-pet` / `DeepSeek-Balance-Whale-Widget` 泛化改造的桌面小鲸鱼助手（Electron）：集成 DeepSeek 余额监控、云端与本地模型分流对话、白名单文件工具与本地 ComfyUI 生图（MIT 许可，须自备模型或 ComfyUI 服务）。
 - [arthurbot](https://github.com/XcfyX/arthurbot) - 「ArthurBot（阿瑟）」为 AI 与大肥鱼提供实体机器身体的开源具身平台（旧 Android 手机 + ESP32-S3 + 4 层集中背板 PCB + 360° 激光雷达，含 Kotlin 安全核心与仿真单元测试）：采用 GPL-3.0 许可，硬件复刻须严格遵循电气与保险丝安全规范。
+- [OpenFish](https://github.com/Eas00000n/OpenFish) - 独立多端个人陪伴体「OpenFish」完整开源宿主（Electron 桌面端 + React + TypeScript + Docker/Android）：为大肥鱼及内置第二角色「哈基米」提供房间作息、朋友圈、日记、多鱼群聊及可控独立浏览器浏览（采用带反 Claude/Anthropic 排他条款的 `MITNC-1.0` 许可）。
+- [WhaleMaid](https://github.com/Xiaxin1235/WhaleMaid) - 面向 DSH Desktop 的「WhaleMaid」自动任务推进与独立验证插件：支持 git worktree 隔离执行、项目依赖雷达、实验宅邸视图及大肥鱼长期记忆伙伴对话（MIT 许可，适配 DSH 0.2.x–0.4.x 并需 Node.js ≥ 22.19）。
+- [HaireXe-fish-economy](https://github.com/HaireXe-d/HaireXe-fish-economy) - 「养鱼经济学」面向 QQ 与 B 站养鱼插件的 DSH Token 开销优化插件：通过工具闸门休眠、超长结果掐头去尾、重复流程折叠与多合一工具降低上下文膨胀（MIT 许可，默认仅作用于路径含 `whale` 的会话）。
+- [dsh-cookie-meter](https://github.com/ridistant8-art/dsh-cookie-meter) - 「Cookie 百分表」DSH 桌面版登录态防溢出实用插件：实时检测 Chromium cookie jar 对 `maxHeaderSize` 的占用百分比、过半预警并支持安全一键清理以防 HTTP 431 拒绝登录（MIT 许可）。
 
 ## 生态观察
 
 - [dafeiyu-cleaner](https://github.com/liyupi/dafeiyu-cleaner) - 在浏览器本地识别与隐藏 B 站 AI 机器人评论的扩展，可用于观察用户对自动化账号互动的体验需求。
 - [bilibili-dafeiyu-blocker](https://github.com/ybyz2/bilibili-dafeiyu-blocker) - 在 B 站评论区识别与屏蔽「大肥鱼」类 AI 人格账号的油猴脚本（支持简繁匹配及批量删除 / 拉黑），可用于观察社区对自动化互动的反馈。
 - [chat-memory-benchmark](https://github.com/Ornn8/chat-memory-benchmark) - 中文陪伴记忆评测基准，覆盖 `dsh-fish-memory`、`dsh-dot`、`dsh-plugin-memory-graph` 等大肥鱼与 DSH 记忆插件的长短对话及自然召回测评；代码与虚构示例采用 MIT 许可，榜单自测成绩注有待独立复核边界。
+- [spinlens](https://github.com/Aolibibi/spinlens) - 「话术照妖镜」面向 B 站评论区讨论的 8 类话术识别与证据原话提取工具（Node.js + 规则/LLM/本地微调三引擎），缘起 2026 年 9 月 DeepSeek 拟人形象社区争议且仅作语言现象标注不作是非判决（MIT 许可，启用本地微调引擎须另行下载 Release 模型权重）。
 
 ## 相关清单
 
@@ -310,6 +393,7 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - 2026-11-25 更新：全量复扫关键词库与上游清单，新增 16 个条目（RuiC-2D、linsport/dsh-whale-persona、dsh-familiar-memory、dsh-fishbowl-town、dsh-dot、dafeiyu-config-pack、dsh-dafeiyu、BlueFatFish、baifanyu、dsh-ui-whale、dsh-whale-galgame、dsh-whale-girl-pet、dsh-plugin-xiaomi-mimo-tts、WhaleIsle、bilibili-dafeiyu-blocker、dsh-meme-hub），全部经只读代码审查通过；3 个候选（DSQQ、dafeiyu-live、kinganyi/fish）因缺少正式许可或授权声明冲突判为 BORDERLINE 并列入观察名单；同步更新 Issue 模板分类。
 - 2026-12-02 更新：复扫关键词库、上游清单与观察名单并完成 66 个非 fork 活跃候选仓库只读树审（另预筛 Eynnzerr/blue-fish-studio；部分其余候选因未认证 Core API 限流顺延下轮树审），新增 54 个条目（素材与二创 6、人设与角色表达 3、记忆与成长 4、QQ 生活 3、微信与多平台接入 1、平台生活与内容理解 1、直播与游戏 5、桌宠与皮肤 27、语音与歌声 1、框架与工具 2、生态观察 1），同名仓库已按 owner/repo 区分；新增 7 个 BORDERLINE 候选（gmskywalker/deepseek-fat-fish-codex-pet、xituisuany-max/dsh-client-ui-pet、Eynnzerr/blue-fish-studio、azwosile/DeepSeek-whale-girl-3D、sh2234113/feiyu-room-template、roseion/dsh-dayu-fish-skin、YJackie-Li/DeepSeek-chan）并同步复核现有观察名单，拒收 5 个 FAIL 候选（wxzjss/dsh-whale-loli、Vivy33/astrbot_plugin_fish_heart、Anarrogantcat/dsh-identity、alingalingling/ui-status-label、varsian/ghost）。
 - 2026-12-09 更新：全量复扫关键词库（含生态组合词与分页补充）、上游清单（0xsline/awesome-deepseek-harness、awesome-dsh-plugin/awesome-dsh-plugin）、外围推荐与观察名单，完成 56 个非 fork 活跃候选仓库只读树审及源码头中尾抽样（另预筛 a2244921700-code/blue-fat-fish-battle；guohuiyuan/dafeiyu-oss-rank 因未认证 Core API 限流顺延下轮树审），将已迁移的 `ssamurias/dsh-fish` 更新为 `mochi-fish/dsh-fish`，新增 51 个条目（素材与二创 8、人设与角色表达 6、记忆与成长 5、QQ 生活 7、微信与多平台接入 4、平台生活与内容理解 3、直播与游戏 5、桌宠与皮肤 8、语音与歌声 3、框架与工具 2），同名仓库已按 owner/repo 区分；新增 4 个 BORDERLINE 观察候选（my12yyds/WeChatGirl、2048Nemo/DeskPet、HermitST/dafeiyu-rvc、a2244921700-code/blue-fat-fish-battle）并同步复核现有观察名单，拒收 1 个树审 FAIL 候选（kuroshio4396/dafayu-pixiv-duty，实为无鲸鱼娘元素的通用 Pixiv 工具 `dsh-pixiv-scroll`）及若干预筛离题/占位/R18 项目。
+- 2026-12-31 更新：全量复扫关键词库（`sort=updated` 与 `sort=stars` 共覆盖 2,725 个去重仓库）、上游清单（0xsline/awesome-deepseek-harness、awesome-dsh-plugin/awesome-dsh-plugin）与观察名单，完成 93 个非 fork 活跃候选仓库只读文件树审查及源码头中尾抽样；将已迁移的 `daemon1s/opencode-deepseek-chan` 更新为 `ydaemon/opencode-deepseek-chan`，新增 83 个条目（素材与二创 6、人设与角色表达 6、记忆与成长 4、QQ 生活 5、微信与多平台接入 6、平台生活与内容理解 3、直播与游戏 3、桌宠与皮肤 42、语音与歌声 3、框架与工具 4、生态观察 1），同名仓库已按 `owner/repo` 区分；新增 8 个 BORDERLINE 观察候选（wmx43-code/whale-neuron-memory、yunxiiQwQ/dsh-maid-whale-UI、Alex213321/dsh-desktop、GarfieldZhung/DeepSeek-Whale-Girl、vczh/FatFishFairy、dora2114/ai-girls-3d、xxnb0/deepseek-chan-fanpack、anka-afk/blue-fat-fish-meme-pack）并同步复核既有观察名单，拒收 2 个树审 FAIL 候选（guohuiyuan/dafeiyu-oss-rank 为通用 GitHub 开源榜且无鲸鱼娘实质生态关联，zhiyou-conder/deepseek-pet 分发主板硬件绑定锁可执行程序并遗留会话 JSONL 日志与解包脚本）及若干预筛离题、镜像/已迁移（whalegirl12/whale_girl、omdsh-dev/dsh-gal、xdtbp/DaFeiYu）、空仓、Claude 换皮与 R18/破甲项目。
 - 本清单围绕 DeepSeek 相关鲸鱼娘社区形象及可用于角色项目的工具整理，不规定唯一人设；收录的通用工具也服务于其他角色与场景。
 - 图片、模型、音色、提示词及代码可能各自采用不同许可。引用前请查看原作者与具体作品的授权；仓库的代码许可不能直接用于判断所有附带素材的许可。
 - 本仓库的许可适用于原创整理文字；所链接项目和作品遵循各自许可。本项目为社区资源整理，不代表 DeepSeek、腾讯、Bilibili 或被收录项目的官方立场。
