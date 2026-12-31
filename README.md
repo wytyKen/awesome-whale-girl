@@ -320,6 +320,7 @@ QQ 接入包含机器人平台与 OneBot 网关等不同路线，具体账号形
 - [dleaf6211-hash/dsh-whale-pet](https://github.com/dleaf6211-hash/dsh-whale-pet) - 浏览器右下角鲸鱼娘与 Windows 置顶木牌双形态同步桌宠：支持真实账单差值、19 句预合成语音播报、跨午夜免打扰与低余额提醒（MIT 许可，Windows 桌面态依赖 PowerShell + WPF）。
 - [live2d-renderer-plugin](https://github.com/canyueY/live2d-renderer-plugin) - 「肥鱼 Live2D 模型渲染插件」绑定外部 `MurasamePet Lite` PyQt/Cubism 渲染器的 DSH 控制与语音桥接插件（AGPL-3.0-or-later 许可，限 Windows 10/11 且须另行从 Releases 下载配套桌宠运行包）。
 - [dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) - 「鲸鱼工位」Go 原生 Win32 逐像素透明像素鲸鱼办公室桌面宠物：六席位会话状态、12 种帽子、子代理小鲸鱼、边缘叠罗汉、家具拖拽装修与 7 套节日主题（MIT 许可，含自研像素资产与 Fusion Pixel 字体并限 Windows 使用）。
+- [deepseek-whale-codex-pet](https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet) - 跨生态参考：面向 Orca 与 Codex 桌面端的「大肥鱼」9 态响应式 `.codex-pet` 桌宠包（支持待机、写代码、思考冒泡、光环庆祝、悬停跃动、左右拖拽与报错状态，并附带可复现构建脚本与标准 Codex V1 导出；代码 MIT，衍生自 `PC2005-cloud/dsh-pet` 的角色动画与形象遵循 CC BY-NC-SA 4.0 禁止商用并保留原作者署名链）。
 
 ## 语音与歌声
 
